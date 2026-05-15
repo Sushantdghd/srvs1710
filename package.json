@@ -1,0 +1,19 @@
+{
+  "name": "ca-office-manager",
+  "version": "1.0.0",
+  "description": "CA Office Manager — production build",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "NODE_ENV=production node dist/index.mjs",
+    "migrate": "node scripts/migrate.mjs",
+    "seed": "NODE_ENV=production node dist/seed.mjs",
+    "setup": "npm run migrate && npm run seed"
+  },
+  "dependencies": {
+    "pg": "^8.13.0"
+  }
+}

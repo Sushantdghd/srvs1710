@@ -1,0 +1,19 @@
+# Node
+node_modules/
+dist/
+build/
+.next/
+
+# Python
+venv/
+.venv/
+__pycache__/
+
+# Replit
+.local/
+
+# Logs
+*.log
+
+# Environment
+.env
